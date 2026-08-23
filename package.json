@@ -1,0 +1,23 @@
+{
+  "name": "verteiltesystemenowo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "setup:hooks": "git config core.hooksPath .git-hooks",
+    "postinstall": "npm run setup:hooks"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dzelilnowopolski/VerteilteSystemeNowo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dzelilnowopolski/VerteilteSystemeNowo/issues"
+  },
+  "homepage": "https://github.com/dzelilnowopolski/VerteilteSystemeNowo#readme"
+}
