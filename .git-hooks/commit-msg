@@ -1,0 +1,15 @@
+#!/usr/bin/env node
+const fs = require('fs');
+
+const commitMsgFile = process.argv[2];
+const commitMsg = fs.readFileSync(commitMsgFile, 'utf8').trim();
+
+const conventionalWithTicketRegex = /^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-z0-9-_]+\))?!?: .*(#\d+|[A-Z]+-\d+).*$/i;
+
+if (!conventionalWithTicketRegex.test(commitMsg)) {
+  console.error('\n Please enter a Ticket Number');
+  process.exit(1);
+}
+
+console.log('Commit valid.');
+process.exit(0);
